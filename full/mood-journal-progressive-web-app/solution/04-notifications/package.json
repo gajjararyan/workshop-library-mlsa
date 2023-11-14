@@ -4,10 +4,10 @@
   "description": "A mood tracker and daily journal app",
   "main": "index.js",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "start": "npm run build && vite preview",
-    "start-remote": "vite --host"
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
+    "start": "node init && npm run build && vite preview",
+    "start-remote": "node init && vite --host"
   },
   "author": "",
   "license": "ISC",
